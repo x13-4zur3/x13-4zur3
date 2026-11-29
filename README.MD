@@ -14,11 +14,11 @@ I build desktop applications, web platforms, and automation tools with a focus o
 
 ### Featured Projects
 
-* **[Folio Data Studio](https://github.com)** — Desktop workspace for turning local files and plain-language prompts into interactive dashboards (`Tauri v2`, `JavaScript`, `Rust`).
-* **[Productivity](https://github.com/productivity)** — Personal workspace for journaling, tasks, calendar planning, and timed focus sessions (`Python`, `SQLite`, `PostgreSQL`).
+* **[Folio Data Studio](https://github.com/x13-4zur3/folio)** — Desktop workspace for turning local files and plain-language prompts into interactive dashboards (`Tauri v2`, `JavaScript`, `Rust`).
+* **[Productivity](https://github.com/x13-4zur3/productivity)** — Personal workspace for journaling, tasks, calendar planning, and timed focus sessions (`Python`, `SQLite`, `PostgreSQL`).
 * **[Nepali Community of Belleville](https://communitywebsite-i61hlyp6h-balish220-gmailcoms-projects.vercel.app)** — Responsive community web platform for events, announcements, and galleries (`React`, `TypeScript`, `Tailwind CSS`).
-* **[Discord Automation Bot](https://github.com)** — Moderation, slash commands, per-server configuration, and activity logging (`Python`, `Discord.py`, `SQLite`).
-* **[Pulse](https://github.com/pulse)** — Windows host telemetry and observability dashboard concept (`Windows`, `Telemetry`).
+* **[Discord Automation Bot](https://github.com/x13-4zur3/Chinese-spy)** — Moderation, slash commands, per-server configuration, and activity logging (`Python`, `Discord.py`, `SQLite`).
+* **[Pulse](https://github.com/x13-4zur3/pulse)** — Windows host telemetry and observability dashboard concept (`Windows`, `Telemetry`).
 
 ---
 
